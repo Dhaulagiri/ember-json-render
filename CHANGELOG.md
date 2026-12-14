@@ -1,5 +1,11 @@
 # ember-json-render
 
+## 0.2.3
+
+### Patch Changes
+
+- e907e40: Update the core peer dependency to 0.24 for ordered action follow-ups, expression conditions, and catalog and streaming fixes.
+
 ## 0.2.2
 
 ### Patch Changes
