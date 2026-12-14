@@ -12,7 +12,7 @@
   "license": "Apache-2.0",
   "peerDependencies": {
     "@glimmer/component": "^2.0.0",
-    "@json-render/core": "^0.23.0",
+    "@json-render/core": "^0.24.0",
     "ember-source": "^5.0.0 || ^6.0.0 || ^7.0.0"
   },
   "devDependencies": {
